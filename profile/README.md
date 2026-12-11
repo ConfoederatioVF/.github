@@ -1,13 +1,13 @@
-<a href = "https://confoederatio.org"><img src = "https://i.postimg.cc/XqLmgJRJ/confoederatio26-banner.png" width = "100%"></a>
+<a href = "https://confoederatio.org"><img src = "https://confoederatio.org/gfx/interface/banners/confoederatio26_banner.png" width = "100%"></a>
 
 ---
 
 <table>
   <tr>
     <td align = "center" colspan = 3>
-      <img src = "https://i.postimg.cc/zBvCL87Y/cad-coat-of-arms-logo.png" width = "32%">
-      <img src = "https://i.postimg.cc/3ND2B1zL/crd-coat-of-arms-logo.png" width = "32%">
-      <img src = "https://i.postimg.cc/HxNQXRvc/ctd-coat-of-arms-logo.png" width = "32%">
+      <img src = "https://confoederatio.org/gfx/interface/logos/cad_coat_of_arms_logo.png" width = "32%">
+      <img src = "https://confoederatio.org/gfx/interface/logos/crd_coat_of_arms_logo.png" width = "32%">
+      <img src = "https://confoederatio.org/gfx/interface/logos/ctd_coat_of_arms_logo.png" width = "32%">
       <br>
     </td>
   </tr>
