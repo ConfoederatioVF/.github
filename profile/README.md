@@ -1,4 +1,4 @@
-<a href = "https://confoederatio.org"><img src = "https://cdn.confoederatio.org/banner/confoederatio26_banner.png" width = "100%"></a>
+<a href = "https://confoederatio.org"><img src = "https://cdn.confoederatio.org/banner/confoederatio26_banner.jpg" width = "100%"></a>
 
 ---
 
