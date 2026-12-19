@@ -1,6 +1,6 @@
 # Stadestér
 
-Last updated: **19 December 2026**
+Last updated: **16 December 2026**
 
 Individual Stadestér datasets are listed by version, i.e. Stadestér 1.0, 1.1, 2.0.
 
@@ -139,7 +139,7 @@ To prevent duplication, Stadestér relies on the source map contained in `stades
 
 See [Operation VISCOUNT](https://datavault.confoederatio.org/s/imczHJFK6H2Pp4N) for more information on in-progress research.
 
-[Image 1 about here.]
+![Demographic macro-regions in VISCOUNT.](.attachments.114470/image.png)
 
 **Stadestér 2.0** is split up into 14 different macro-regional models for assessing both population substratas as well as settlement gazetteers. It was assembled via the recursive scrape of every archaeological registry, gazetteer, HGIS dataset, and paper on population studies publicly accessible to the internet.
 
