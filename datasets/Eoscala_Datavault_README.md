@@ -20,6 +20,7 @@ For socioeconomic researchers, the following open datasets may also prove valuab
 ⚠️ **Data Caveats.**
 
 1. In certain cases we have chosen to preserve the statistical borders used by historians or statisticians in secondary/aggregate sources for academic purposes. Some borders may therefore be anachronistic.
+2. `admin_modern/` undergoes post-processing to deal with coastline changes over the Holocene. Pixels not covered by the original raster are kNN-binned. Binned areas are snapped to palaeo-watersheds where available.
 
 # File Structure.
 
