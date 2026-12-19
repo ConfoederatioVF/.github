@@ -1,6 +1,6 @@
 # Velkscala 1.0
 
-Last updated: **16 December 2026**
+Last updated: **19 December 2026**
 
 A consistent geospatial database of demographic, land use, and ecological indicators from 10000BC-2026AD, at 5-arcmin resolution. Rasters are WGS84 Equirectangular, 4320×2160, and split into 219 timesteps: 100-year intervals from 10000BC to 1700AD, 10-year intervals from 1700AD to 1950AD, and 1-year intervals since. 1AD uses the year 0 for technical purposes.
 
