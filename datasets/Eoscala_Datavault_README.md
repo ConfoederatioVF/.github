@@ -1,6 +1,6 @@
 # Eoscala 1.5
 
-Last updated: **19 December 2026**
+Last updated: **16 December 2026**
 
 A geospatial database of economic indicators and national accounts from 10000BC-2026AD, at 5-arcmin resolution. Most rasters are WGS84 Equirectangular, 4320×2160, and split into 219 timesteps: 100-year intervals from 10000BC to 1700AD, 10-year intervals from 1700AD to 1950AD, and 1-year intervals since. 1AD uses the year 0 for technical purposes. Cells with <1 inhabitant are excluded from per capita calculations.
 
