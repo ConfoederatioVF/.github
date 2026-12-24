@@ -65,7 +65,7 @@ Confoederatio, Artistic Division is in charge of UI/UX design as well as artwork
 
 __Archives:__
 - **Preservés des Confoederatio**: Digital and physical archives of ~4000 historical atlases and maps. You can open a private inquiry if you are interested in the physical holdings of the Preservés.
-  - [📚 Digital Preservés](https://discord.com/channels/548994743925997570/1087880811501600788) | [📖 Physical Preservés](https://mailto:vf@confoederatio.org)
+  - [📚 Digital Preservés](https://github.com/CAD-Preserves) | [📖 Physical Preservés](https://mailto:vf@confoederatio.org)
 
 __Datasets (Histmap):__
 - **Atlas:** A vector database of de jure and de facto polities and combatants at a global level from 3500BC to 2025AD.
